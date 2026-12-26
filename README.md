@@ -1,8 +1,19 @@
-# Paint Drawing App
+# Çizim Atölyesi
 
-A Windows Forms desktop drawing application built with C# and .NET Framework 4.7.2.
+**C# Windows Forms ile fırça, renk seçimi, silgi, geri alma ve görsel kaydetme araçları sunan masaüstü çizim uygulaması.**
 
-> **Türkçe özet:** C# Windows Forms ile hazırlanmış; çizim, renk ve kalınlık seçimi, silgi, geri alma, temizleme, görsel açma ve kaydetme özellikleri bulunan masaüstü çizim uygulamasıdır.
+Boş bir tuvalde çizime başlayabilir veya mevcut bir görseli açıp üzerine işaretler ekleyebilirsiniz.
+
+## Örnek kullanım
+
+Bir görsel açın ve iki farklı fırça kalınlığıyla çizgi çizin. Son işlemi geri alarak sonucu kontrol edin. Orijinali korumak için çalışmayı farklı bir dosya adıyla kaydedin.
+
+## Çalıştırma
+
+Visual Studio’da .NET masaüstü geliştirme bileşeniyle `WindowsFormsApp1.sln` dosyasını açın. Proje .NET Framework 4.7.2 kullanır. Eski kaynak biçimi için System.Resources.Extensions bağımlılığı gerekebilir. Yeni derleme doğrulanmamıştır.
+
+<details>
+<summary>Teknik ayrıntılar ve kurulum notları</summary>
 
 ## Features
 
@@ -24,6 +35,4 @@ A Windows Forms desktop drawing application built with C# and .NET Framework 4.7
 - UI technology: Windows Forms
 - The portfolio version excludes Visual Studio caches and compiled binaries.
 
-## Verification note
-
-The source code has been reviewed and the prior compiled application is present in the original project folder. A fresh build in this environment is blocked by the legacy WinForms resource format and the absence of its required `System.Resources.Extensions` build dependency; build it with Visual Studio's .NET desktop workload before making the repository public.
+</details>
